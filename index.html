@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azad Project Atlas | Kumar Azad</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif;background:#0d1117;color:#e6edf3;min-height:100vh}
+a{color:#58a6ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.hero{background:linear-gradient(135deg,#161b22,#0d1117);padding:60px 20px;text-align:center;border-bottom:1px solid #30363d}
+.hero h1{font-size:2.8rem;font-weight:700;background:linear-gradient(90deg,#58a6ff,#79c0ff,#a5d6ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
+.hero p{color:#8b949e;font-size:1.1rem;max-width:600px;margin:0 auto 20px}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:15px}
+.badge{background:#21262d;border:1px solid #30363d;padding:6px 14px;border-radius:20px;font-size:0.85rem;color:#58a6ff}
+.container{max-width:1100px;margin:0 auto;padding:40px 20px}
+section{margin-bottom:50px}
+h2{font-size:1.6rem;color:#e6edf3;margin-bottom:20px;padding-bottom:10px;border-bottom:1px solid #30363d}
+.featured{background:linear-gradient(135deg,#161b22,#1a2332);border:1px solid #388bfd;border-radius:12px;padding:30px;margin-bottom:30px}
+.featured h3{font-size:1.4rem;color:#58a6ff;margin-bottom:8px}
+.featured .tag{background:#1f4a7c;color:#79c0ff;padding:3px 10px;border-radius:12px;font-size:0.78rem;margin-right:6px;display:inline-block;margin-bottom:10px}
+.featured p{color:#8b949e;margin:10px 0}
+.featured .links a{background:#238636;color:#fff;padding:8px 16px;border-radius:6px;margin-right:10px;font-size:0.88rem;display:inline-block;margin-top:10px}
+.featured .links a.secondary{background:#21262d;border:1px solid #30363d}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:22px;transition:border-color 0.2s,transform 0.2s}
+.card:hover{border-color:#58a6ff;transform:translateY(-3px)}
+.card h3{font-size:1.05rem;color:#e6edf3;margin-bottom:8px}
+.card p{color:#8b949e;font-size:0.9rem;margin-bottom:12px}
+.card .status{display:inline-block;padding:3px 10px;border-radius:12px;font-size:0.78rem;margin-bottom:10px}
+.status.completed{background:#1a4a2e;color:#3fb950}
+.status.progress{background:#3a2b00;color:#d29922}
+.card .lang{font-size:0.8rem;color:#8b949e}
+.card .lang span{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.card a.btn{display:inline-block;margin-top:10px;margin-right:8px;padding:5px 12px;border-radius:6px;font-size:0.82rem;background:#21262d;border:1px solid #30363d;color:#58a6ff}
+.ai-section .card{border-left:3px solid}
+.ai-chatgpt{border-left-color:#10a37f!important}
+.ai-claude{border-left-color:#d97706!important}
+.ai-codex{border-left-color:#6366f1!important}
+.ai-cowork{border-left-color:#ec4899!important}
+.loading{text-align:center;color:#8b949e;padding:30px}
+.stats{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.stat{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:16px 24px;text-align:center}
+.stat .num{font-size:1.8rem;font-weight:700;color:#58a6ff}
+.stat .label{font-size:0.82rem;color:#8b949e;margin-top:4px}
+footer{text-align:center;padding:30px;border-top:1px solid #30363d;color:#8b949e;font-size:0.9rem}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Azad Project Atlas</h1>
+  <p>Kumar Azad &mdash; Physics &bull; Mathematics &bull; AI &bull; Quantum Computing</p>
+  <div class="badges">
+    <span class="badge">Physics</span>
+    <span class="badge">Mathematics</span>
+    <span class="badge">AI / ML</span>
+    <span class="badge">Quantum Computing</span>
+    <span class="badge">Python</span>
+    <span class="badge">Web Dev</span>
+  </div>
+  <div style="margin-top:20px">
+    <a href="https://github.com/KrAzad0" style="background:#21262d;border:1px solid #30363d;color:#58a6ff;padding:10px 22px;border-radius:6px;margin:5px;display:inline-block">GitHub Profile</a>
+    <a href="https://krazad0.github.io" style="background:#238636;color:#fff;padding:10px 22px;border-radius:6px;margin:5px;display:inline-block">Live Portfolio</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="stats" id="stats">
+    <div class="stat"><div class="num" id="repo-count">...</div><div class="label">Public Repos</div></div>
+    <div class="stat"><div class="num" id="follower-count">...</div><div class="label">Followers</div></div>
+    <div class="stat"><div class="num" id="following-count">...</div><div class="label">Following</div></div>
+    <div class="stat"><div class="num">4</div><div class="label">AI Projects</div></div>
+  </div>
+
+  <section>
+    <h2>Featured Completed Project</h2>
+    <div class="featured">
+      <span class="tag">Completed</span><span class="tag">Quantum Physics</span><span class="tag">Visualization</span>
+      <h3>quantum-mechanics-gallery</h3>
+      <p>A curated gallery of Quantum Mechanics concepts, equations, architectures, and visualizations &mdash; inspired by Sebastian Raschka's LLM Architecture Gallery. Covers wave functions, operators, entanglement and more.</p>
+      <div class="links">
+        <a href="https://github.com/KrAzad0/quantum-mechanics-gallery">View on GitHub</a>
+        <a href="https://github.com/KrAzad0/quantum-mechanics-gallery#readme" class="secondary">README</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Current AI Builds</h2>
+    <div class="grid ai-section">
+      <div class="card ai-chatgpt">
+        <span class="status progress">In Progress</span>
+        <h3>ChatGPT Project</h3>
+        <p>Currently building an AI-assisted project powered by ChatGPT. Exploring prompt engineering, structured outputs, and integration patterns.</p>
+        <a href="https://github.com/KrAzad0" class="btn">GitHub</a>
+      </div>
+      <div class="card ai-claude">
+        <span class="status progress">In Progress</span>
+        <h3>Claude Project</h3>
+        <p>Building with Anthropic Claude &mdash; focused on long-context reasoning, document analysis, and structured AI workflows.</p>
+        <a href="https://github.com/KrAzad0" class="btn">GitHub</a>
+      </div>
+      <div class="card ai-codex">
+        <span class="status progress">In Progress</span>
+        <h3>Codex Project</h3>
+        <p>Using OpenAI Codex for code generation, automated refactoring, and developer productivity tooling experiments.</p>
+        <a href="https://github.com/KrAzad0" class="btn">GitHub</a>
+      </div>
+      <div class="card ai-cowork">
+        <span class="status progress">In Progress</span>
+        <h3>ClaudeCowork Project</h3>
+        <p>Collaborative AI workspace built with Claude &mdash; designed for co-working sessions, real-time editing, and multi-agent task coordination.</p>
+        <a href="https://github.com/KrAzad0" class="btn">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>All GitHub Repositories</h2>
+    <div class="grid" id="repos-grid">
+      <div class="loading">Loading repositories from GitHub...</div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>Kumar Azad &mdash; <a href="https://github.com/KrAzad0">KrAzad0</a> &bull; Azad Project Atlas &bull; Built with GitHub Pages</p>
+</footer>
+
+<script>
+async function loadGitHubData() {
+  try {
+    const userRes = await fetch('https://api.github.com/users/KrAzad0');
+    const user = await userRes.json();
+    document.getElementById('repo-count').textContent = user.public_repos || '45';
+    document.getElementById('follower-count').textContent = user.followers || '0';
+    document.getElementById('following-count').textContent = user.following || '2';
+  } catch(e) {
+    document.getElementById('repo-count').textContent = '45';
+  }
+
+  try {
+    const reposRes = await fetch('https://api.github.com/users/KrAzad0/repos?sort=updated&per_page=30');
+    const repos = await reposRes.json();
+    const grid = document.getElementById('repos-grid');
+    grid.innerHTML = '';
+    const colors = {Python:'#3572A5',Jupyter_Notebook:'#DA5B0B',JavaScript:'#f1e05a',HTML:'#e34c26',CSS:'#563d7c',C:'#555555'};
+    repos.forEach(repo => {
+      const lang = repo.language || '';
+      const color = colors[lang.replace(' ','_')] || '#8b949e';
+      const card = document.createElement('div');
+      card.className = 'card';
+      card.innerHTML = `
+        <span class="status completed">Public</span>
+        <h3>${repo.name}</h3>
+        <p>${repo.description || 'No description provided.'}</p>
+        <div class="lang">${lang ? `<span style="background:${color}"></span>${lang}` : ''} &nbsp; Stars: ${repo.stargazers_count}</div>
+        <a href="${repo.html_url}" class="btn" target="_blank">View Repo</a>
+        ${repo.homepage ? `<a href="${repo.homepage}" class="btn" target="_blank">Live</a>` : ''}
+      `;
+      grid.appendChild(card);
+    });
+  } catch(e) {
+    document.getElementById('repos-grid').innerHTML = '<div class="loading">Could not load repos. Visit <a href="https://github.com/KrAzad0">GitHub</a> directly.</div>';
+  }
+}
+loadGitHubData();
+</script>
+
+</body>
+</html>
